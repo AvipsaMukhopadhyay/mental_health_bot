@@ -1,0 +1,28 @@
+{
+    "burnout": {
+        "It sounds like you're exhausted. Try to rest and take things slowly.": 1.6561,
+        "You\u2019ve been doing a lot. It\u2019s okay to pause and recharge.": 0.1
+    },
+    "loneliness": {
+        "You're not alone in feeling this.": -0.8,
+        "Maybe reaching out to someone could help.": 0.322759,
+        "That sounds really isolating. I'm here with you.": 0.0,
+        "Feeling disconnected can be really hard. Want to share more?": 0.1
+    },
+    "anxiety": {
+        "Take a deep breath. You're going to be okay.": 1.9565938,
+        "Focus on what you can control right now.": 0
+    },
+    "depression": {
+        "I'm really sorry you're feeling this way.": -1.9524499999999996,
+        "You matter. Want to talk more about it?": -4
+    },
+    "stress": {
+        "Try breaking your tasks into smaller steps.": 1.0,
+        "Take a short break and prioritize what matters.": 0
+    },
+    "neutral": {
+        "Glad you're doing okay!": 1.45927,
+        "Tell me more about your day.": 0.1
+    }
+}

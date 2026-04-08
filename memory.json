@@ -1,0 +1,32 @@
+{
+    "history": [
+        "burnout",
+        "loneliness",
+        "burnout",
+        "anxiety",
+        "anxiety",
+        "stress",
+        "anxiety",
+        "depression",
+        "anxiety",
+        "neutral",
+        "burnout",
+        "loneliness",
+        "loneliness",
+        "stress",
+        "burnout",
+        "depression",
+        "stress",
+        "neutral",
+        "neutral",
+        "neutral"
+    ],
+    "emotion_count": {
+        "burnout": 4,
+        "loneliness": 3,
+        "anxiety": 4,
+        "stress": 3,
+        "depression": 2,
+        "neutral": 4
+    }
+}

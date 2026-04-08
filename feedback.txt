@@ -1,0 +1,15 @@
+I feeling invisible | loneliness | You're not alone in feeling this. | n
+I am not fine | neutral | Tell me more about your day. | y
+I am stressed | stress | Take a short break and prioritize what matters. | y
+I feel like I am fading | depression | You matter. Want to talk more about it? | yes
+yes | anxiety | Focus on what you can control right now. | I am not enough
+I am not enough | anxiety | Focus on what you can control right now. | y
+I am exhausted and tired I don't know what to do | burnout | It sounds like you're exhausted. Try to rest and take things slowly. | n
+I am tired | burnout | You’ve been doing a lot. It’s okay to pause and recharge. | y
+do you think I can do it? | anxiety | Focus on what you can control right now. | n
+do you think I can do it? | anxiety | Take a deep breath. You're going to be okay. | y
+thank you | anxiety | Focus on what you can control right now. | n
+thank you | anxiety | Take a deep breath. You're going to be okay. | n
+I am okay | neutral | Tell me more about your day. | n
+I am okay | neutral | Tell me more about your day. | n
+I am okay | neutral | Glad you're doing okay! | y
